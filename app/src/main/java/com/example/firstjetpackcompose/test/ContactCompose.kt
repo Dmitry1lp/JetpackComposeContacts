@@ -1,4 +1,4 @@
-package com.example.firstjetpackcompose.compose
+package com.example.firstjetpackcompose.test
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box

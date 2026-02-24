@@ -1,10 +1,9 @@
-package com.example.firstjetpackcompose
+package com.example.firstjetpackcompose.test
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import com.example.firstjetpackcompose.compose.Contact
-import com.example.firstjetpackcompose.compose.ContactColumn
+import com.example.firstjetpackcompose.R
 
 class MainActivity: ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

@@ -1,4 +1,4 @@
-package com.example.firstjetpackcompose.compose
+package com.example.firstjetpackcompose.test
 
 data class Contact(
     val name: String, //Имя
@@ -10,5 +10,3 @@ data class Contact(
     val address: String, //Адрес
     val email: String? = null, //E-mail
 )
-
-
